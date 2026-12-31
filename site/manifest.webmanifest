@@ -1,13 +1,13 @@
 {
   "name": "Eco Analytics AI",
-  "short_name": "Eco AI",
-  "description": "Your soil, your season, your dollars, with an AI garden helper. Free garden analytics for backyard growers.",
+  "short_name": "Eco Analytics",
+  "description": "A free garden planner for your own soil, weather and prices.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait-primary",
-  "background_color": "#eef3ea",
-  "theme_color": "#24563a",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
   "categories": [
     "lifestyle",
     "productivity",
